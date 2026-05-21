@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "Lab 11 - Frank Buzano Sosa",
   "scripts": {
-    "dev": "servor src/ index.html 1234 --reload"
+    "dev": "servor src/ index.html 1234 --reload",
+    "deploy": "gh-pages -d src/"
   },
   "keywords": [
     "webcomponents",
@@ -16,5 +17,8 @@
   "packageManager": "pnpm@10.32.1",
   "dependencies": {
     "servor": "^4.0.2"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
