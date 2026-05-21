@@ -1,0 +1,50 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f0ff 0%, #e8e4f0 50%, #f5f0ff 100%);
+  font-family: 'Inter', sans-serif;
+  color: #1e1b4b;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #3b3370;
+  letter-spacing: -0.02em;
+}
+
+user-card::part(avatar) {
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+user-card::part(button) {
+  letter-spacing: 0.03em;
+}
+
+weather-time::part(temperature) {
+  text-shadow: 0 1px 2px rgba(6, 95, 70, 0.15);
+}
+
+warning-badge::part(badge) {
+  font-family: 'Inter', sans-serif;
+}
+
+.hint {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: #6b6198;
+  text-align: center;
+}
