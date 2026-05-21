@@ -41,6 +41,19 @@ class UserDashboard extends HTMLElement {
         ::slotted(warning-badge) {
           grid-column: 1 / -1;
         }
+
+        @media (max-width: 500px) {
+          .dashboard {
+            grid-template-columns: 1fr;
+            padding: 1.2rem;
+            gap: 1rem;
+            margin: 1rem auto;
+          }
+
+          ::slotted(warning-badge) {
+            grid-column: auto;
+          }
+        }
       </style>
 
       <div class="dashboard">

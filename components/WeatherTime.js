@@ -61,12 +61,14 @@ class WeatherTime extends HTMLElement {
         .weather-card {
           background: linear-gradient(135deg, #a7f3d0, #6ee7b7);
           border-radius: 14px;
-          padding: 1.5rem;
+          padding: 1.2rem 1rem;
           display: flex;
           flex-direction: column;
           align-items: center;
-          gap: 0.6rem;
-          height: 65%;
+          justify-content: center;
+          gap: 0.4rem;
+          height: auto;
+          min-height: 0;
           box-sizing: border-box;
           box-shadow: 0 1px 4px rgba(52, 211, 153, 0.12);
           transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -79,14 +81,14 @@ class WeatherTime extends HTMLElement {
 
         .location {
           margin: 0;
-          font-size: 1.1rem;
+          font-size: clamp(0.85rem, 2.5vw, 1.1rem);
           font-weight: 700;
           color: #064e3b;
           font-family: 'Inter', sans-serif;
         }
 
         .temperature {
-          font-size: 2.2rem;
+          font-size: clamp(1.4rem, 5vw, 2.2rem);
           font-weight: 800;
           color: #065f46;
           font-family: 'Inter', sans-serif;
@@ -94,7 +96,7 @@ class WeatherTime extends HTMLElement {
         }
 
         .description {
-          font-size: 0.95rem;
+          font-size: clamp(0.75rem, 2vw, 0.95rem);
           font-weight: 500;
           color: #047857;
           font-family: 'Inter', sans-serif;
@@ -104,7 +106,7 @@ class WeatherTime extends HTMLElement {
         }
 
         .weather-icon {
-          font-size: 1.5rem;
+          font-size: clamp(1rem, 3vw, 1.5rem);
         }
 
         .loading-container {
